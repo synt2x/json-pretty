@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json-pretty"
+version = "1.0.0"
+description = "A tiny CLI that pretty-prints JSON from a file or stdin"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ярослав Потевской" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/synt2x/json-pretty"
+
+[project.scripts]
+json-pretty = "json_pretty:main"
+
+[tool.setuptools]
+py-modules = ["json_pretty"]
