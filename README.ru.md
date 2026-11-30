@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/synt2x/json-pretty/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/json-pretty/actions/workflows/ci.yml)
 
-[English](README.md) · **Русский** · [Wiki](https://github.com/synt2x/json-pretty/wiki/Russian)
+[English](README.md) · **Русский** · [Wiki](https://github.com/synt2x/json-pretty/tree/main/wiki)
 
 🧩 Маленькая CLI-утилита для форматирования JSON из файла или stdin. По умолчанию отступ в два пробела, есть сортировка ключей, свой отступ и однострочный компактный вывод. Без зависимостей — только стандартная библиотека.
 
@@ -84,6 +84,11 @@ json-pretty: invalid JSON at line 3 column 1: Expecting property name enclosed i
 - UTF-8 BOM принимается и игнорируется.
 - Вход должен быть корректным UTF-8; иначе exit `2`.
 - Вывод всегда в UTF-8 с завершающим переводом строки.
+
+## 📚 Wiki
+
+- 🇬🇧 [English](https://github.com/synt2x/json-pretty/blob/main/wiki/Home.md)
+- 🇷🇺 [Русский](https://github.com/synt2x/json-pretty/blob/main/wiki/Russian.md)
 
 ## 🧰 Разработка
 

@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/synt2x/json-pretty/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/json-pretty/actions/workflows/ci.yml)
 
-**English** · [Русский](README.ru.md) · [Wiki](https://github.com/synt2x/json-pretty/wiki)
+**English** · [Русский](README.ru.md) · [Wiki](https://github.com/synt2x/json-pretty/tree/main/wiki)
 
 🧩 A tiny CLI that formats JSON from a file or stdin. Two-space indentation by default, optional key sorting, custom indentation and one-line compact output. Zero dependencies, standard library only.
 
@@ -84,6 +84,11 @@ Nothing is written to stdout when the command fails. An empty file or empty stdi
 - A UTF-8 BOM is accepted and ignored.
 - Input must be valid UTF-8; invalid bytes exit `2`.
 - Output is always UTF-8 with a trailing newline.
+
+## 📚 Wiki
+
+- 🇬🇧 [English](https://github.com/synt2x/json-pretty/blob/main/wiki/Home.md)
+- 🇷🇺 [Русский](https://github.com/synt2x/json-pretty/blob/main/wiki/Russian.md)
 
 ## 🧰 Development
 
