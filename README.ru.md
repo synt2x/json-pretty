@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/synt2x/json-pretty/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/json-pretty/actions/workflows/ci.yml)
 
-[English](README.md) · **Русский**
+[English](README.md) · **Русский** · [Wiki](https://github.com/synt2x/json-pretty/wiki/Russian)
 
 🧩 Маленькая CLI-утилита для форматирования JSON из файла или stdin. По умолчанию отступ в два пробела, есть сортировка ключей, свой отступ и однострочный компактный вывод. Без зависимостей — только стандартная библиотека.
 

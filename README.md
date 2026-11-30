@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/synt2x/json-pretty/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/json-pretty/actions/workflows/ci.yml)
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · [Wiki](https://github.com/synt2x/json-pretty/wiki)
 
 🧩 A tiny CLI that formats JSON from a file or stdin. Two-space indentation by default, optional key sorting, custom indentation and one-line compact output. Zero dependencies, standard library only.
 
