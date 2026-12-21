@@ -57,12 +57,14 @@ def test_nested_structures() -> None:
 
 
 def test_invalid_json_reports_line_and_column() -> None:
-    result = run(stdin='{\n  "a": 1,\n}')
+    # Missing comma: this position is stable across Python versions, while
+    # trailing-comma errors point at a different line/column in 3.13+.
+    result = run(stdin='{\n  "a": 1\n  "b": 2\n}')
     assert result.returncode == 2
     assert result.stdout == b""
     assert b"invalid JSON" in result.stderr
     assert b"line 3" in result.stderr
-    assert b"column 1" in result.stderr
+    assert b"column 3" in result.stderr
 
 
 def test_empty_input_is_an_error() -> None:
