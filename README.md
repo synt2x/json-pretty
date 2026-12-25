@@ -87,8 +87,6 @@ Nothing is written to stdout when the command fails. An empty file or empty stdi
 ## 📚 Wiki
 
 - 🇬🇧 [English](https://github.com/synt2x/json-pretty/blob/main/wiki/Home.md)
-- 🇷🇺 [Русский](https://github.com/synt2x/json-pretty/blob/main/wiki/Russian.md)
-
 ## 🧰 Development
 
 ```bash
